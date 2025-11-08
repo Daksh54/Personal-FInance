@@ -15,18 +15,6 @@ A modern, user-friendly web application designed to help individuals manage thei
 
 ---
 
-## 🚀 Live Demo
-
-👉 [Live Preview](https://personal-finance-manager-nine.vercel.app)
-
----
-
-## 📂 GitHub Repository
-
-📁 [GitHub Repo](https://github.com/ThilinaJayamal/Personal-Finance-Manager)
-
----
-
 ## 🛠️ Tech Stack
 
 - **Frontend**: React, Tailwind CSS
@@ -35,18 +23,6 @@ A modern, user-friendly web application designed to help individuals manage thei
 - **Authentication**: JWT
 - **Deployment**: Vercel (Backend + Frontend)
 
----
-
-## Team Members
-
-- Thilina Jayamal ([@ThilinaJayamal](https://github.com/ThilinaJayamal))
-- Yasiru Rahul [@RahulDivyanja](https://github.com/RahulDivyanja)
-- Chamen Kalindu [@ChamenKalindu](https://github.com/ChamenKalindu)
-- Nishmika Nuran [@nishmikaeka](https://github.com/nishmikaeka)
-
----
-
-## 🧪 Getting Started (Development)
 
 1. Clone the repository:
 
